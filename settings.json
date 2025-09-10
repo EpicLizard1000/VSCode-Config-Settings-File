@@ -1,0 +1,23 @@
+{
+    "workbench.colorTheme": "Aura Dracula Spirit (Soft)",
+    "workbench.activityBar.location": "hidden" ,
+    "workbench.editor.showTabs": "single",
+    "workbench.startupEditor": "none",
+    "workbench.tips.enabled": false,
+    "editor.fontFamily": "'Pixelify Sans SemiBold', 'Pixelify Sans', Consolas, 'Courier New', monospace",
+    "editor.minimap.enabled": false,
+    "breadcrumbs.enabled": false,
+    "workbench.sideBar.location": "right",
+    "workbench.iconTheme": "material-icon-theme",
+    "material-icon-theme.hidesExplorerArrows": true,
+    "workbench.tree.enableStickyScroll": false,
+    "window.zoomLevel": 1.5,
+    "window.titleBarStyle": "native",
+    "custom-ui-style.electron": {
+            "titleBarStyle": "hiddenInset",
+            "trafficLightPosition": {
+                "x": 50,
+                "y": 50
+            }
+    }
+}
